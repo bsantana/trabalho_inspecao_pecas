@@ -39,16 +39,16 @@ Mostra caixas abertas e fechadas (10 peças).
 - **6 — Sair**
 
 ## 🧪 Exemplos de Entrada
-ID: P001
-Peso: 100
-Cor: azul
-Comprimento: 15
+ID: P001\
+Peso: 100\
+Cor: azul\
+Comprimento: 15\
 Resultado: Aprovada
 
-ID: P002
-Peso: 110
-Cor: amarelo
-Comprimento: 8
+ID: P002\
+Peso: 110\
+Cor: amarelo\
+Comprimento: 8\
 Resultado: Reprovada (peso e comprimento fora do limite, cor inválida)
 
 ## ✔️ Regras de Qualidade
